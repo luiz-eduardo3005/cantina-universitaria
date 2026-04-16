@@ -1,0 +1,119 @@
+.admin-orders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  gap: 1rem;
+}
+
+.admin-orders-header h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.admin-orders-filter select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.85rem;
+  font-family: inherit;
+  background: var(--bg-white);
+  cursor: pointer;
+}
+
+.admin-orders-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 1rem;
+}
+
+.admin-order-card {
+  background: var(--bg-white);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.admin-order-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.75rem;
+}
+
+.admin-order-top strong {
+  display: block;
+  font-size: 0.95rem;
+}
+
+.admin-order-date {
+  font-size: 0.78rem;
+  color: var(--text-light);
+}
+
+.admin-order-customer {
+  font-size: 0.88rem;
+  margin-bottom: 0.75rem;
+  color: var(--text-light);
+}
+
+.admin-order-customer strong {
+  color: var(--text);
+}
+
+.admin-order-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.admin-order-items span {
+  font-size: 0.8rem;
+  background: #f1f3f5;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+}
+
+.admin-order-notes {
+  font-size: 0.8rem;
+  color: var(--text-light);
+  background: #f8f9fa;
+  padding: 0.4rem 0.6rem;
+  border-radius: var(--radius);
+  margin-bottom: 0.75rem;
+}
+
+.admin-order-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+
+.admin-order-total {
+  font-size: 1.1rem;
+  color: var(--primary);
+}
+
+.admin-order-status-select {
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.82rem;
+  font-family: inherit;
+  background: var(--bg-white);
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .admin-orders-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .admin-orders-list {
+    grid-template-columns: 1fr;
+  }
+}
